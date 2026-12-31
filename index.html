@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>アガリDASH！ v0.54</title>
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>アガリDASH！ v0.58</title>
 <style>
 :root{color-scheme:dark;--bg:#101c24;--panel:#192d36;--line:#46616a;--gold:#f4cc7f;--mint:#8cddbb;--tile:#fffdf0}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 45%,#263b40 0%,#101c24 75%);color:#e9eee9;font-family:system-ui,"Noto Sans JP",sans-serif;min-height:100dvh;display:flex;justify-content:center}button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}button:focus-visible{outline:3px solid #ffc36e;outline-offset:3px}button:disabled{cursor:default}.app{width:min(100%,900px);padding:18px 18px 25px;display:flex;flex-direction:column;gap:12px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-weight:900;letter-spacing:.08em;font-size:clamp(19px,3.5vw,27px)}.brand small{font-size:10px;font-weight:600;letter-spacing:.05em;color:#97a9ac;margin-left:6px}.tools{display:flex;gap:7px}.tool{border:1px solid #526b71;background:#243942;color:#ddedeb;border-radius:6px;padding:7px 11px;font-size:12px;font-weight:700}.tool:hover{background:#3c5156}.stats{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;background:#15272e;border:1px solid #3b5158;border-radius:10px;padding:11px 18px;gap:10px}.stat{display:flex;flex-direction:column;gap:2px}.stat:last-child{text-align:right}.stat span,.label{font-size:11px;font-weight:700;color:#afc0bf;letter-spacing:.065em}.score{font-size:27px;font-weight:900;font-variant-numeric:tabular-nums;line-height:1.2}.score em{font-size:12px;font-style:normal;font-weight:500}.opponentScore{color:#f3b199}.myScore{color:var(--mint)}.timer{text-align:center;font-size:25px;font-weight:900;font-variant-numeric:tabular-nums}.timer .label{display:block}.hand-area{padding:10px 12px;background:#182a32;border:1px solid #40545b;border-radius:10px}.hand-title{display:flex;align-items:center;justify-content:space-between;gap:5px;margin-bottom:7px;font-size:13px;font-weight:800}.hand-title .count{color:#b6c6c6;font-size:12px}.hand{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:3px;min-width:0}.slot{aspect-ratio:0.73;min-width:0;display:flex;align-items:center;justify-content:center;background:#101e2555;border:1px dashed #4d636a;border-radius:5px}.tile{position:relative;width:100%;height:100%;min-width:0;border:1px solid #b5b29d;border-radius:5px;background:linear-gradient(180deg,#fffef6,#f5eedb);box-shadow:0 3px 0 #b4ad91,0 4px 4px #0005;color:#182522;padding:2px;display:flex;align-items:center;justify-content:center;user-select:none;touch-action:manipulation}.tile:disabled{opacity:1}.tile.man{flex-direction:column;line-height:1.03;font-family:serif;font-weight:900;font-size:clamp(13px,3.2vw,31px)}.tile.man b{font-size:.75em;color:#b33736}.tile.honor{font-family:serif;font-size:clamp(15px,3.6vw,33px);font-weight:900}.tile.white:before{content:"";width:66%;height:72%;border:2px solid #384f62;border-radius:3px}.tile.red{color:#b22c30}.tile.green{color:#1a7356}.pattern{display:grid;width:93%;height:91%;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);align-items:center;justify-items:center}.pip{width:85%;max-width:16px;aspect-ratio:1;border-radius:50%;border:2px solid #164e61;background:radial-gradient(circle,#e9e4c7 17%,#1c6272 22%,#1c6272 46%,#f2efdb 50%,#396577 55%)}.pip.r{border-color:#b13131;background:radial-gradient(circle,#fff3ce 15%,#b13131 20%,#b13131 44%,#f9e1bb 48%,#b13131 54%)}.pip.g{border-color:#1c7855;background:radial-gradient(circle,#e9e4c7 15%,#217a55 20%,#217a55 46%,#f3f0d0 50%,#217a55 55%)}.pip.one{grid-area:1/1/4/4;width:77%;max-width:36px;border-width:3px}.stick{height:85%;width:45%;min-width:3px;border-radius:30%;background:repeating-linear-gradient(0deg,#237353 0 22%,#d6e1b5 23% 29%,#237353 30% 49%)}.stick.r{background:repeating-linear-gradient(0deg,#b23237 0 22%,#f2d3a9 23% 29%,#b23237 30% 49%)}.bird{grid-area:1/1/4/4;color:#1c7652;font-size:clamp(19px,4vw,36px);font-weight:900;line-height:1}.tile.selected{outline:3px solid #ffc76a;outline-offset:0;transform:translateY(-4px);box-shadow:0 1px 0 #b4ad91,0 0 14px #f3b66688}.board-shell{position:relative;background:radial-gradient(ellipse at 50% 30%,#2c6456,#153e37);border:2px solid #55766a;border-radius:13px;box-shadow:inset 0 0 18px #0003;padding:12px 12px 16px}.board-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;color:#c7dcd2;font-size:12px;font-weight:700}.board{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:7px;max-width:566px;margin:auto}.board .cell{position:relative;aspect-ratio:.79;min-width:0}.board .tile.man{font-size:clamp(20px,5vw,36px)}.board .tile.honor{font-size:clamp(22px,5vw,40px)}.board .pip{max-width:20px}.board .pip.one{max-width:46px}.board .bird{font-size:40px}.board .tile:not(:disabled):hover{outline:2px solid #f8d487;transform:translateY(-2px);box-shadow:0 3px 0 #b4ad91,0 4px 9px #0007}.empty{width:100%;height:100%;border:1px solid #79a8972c;border-radius:5px;background:#102f2b44}.ready .tile{cursor:pointer}.wait .tile{cursor:default;filter:brightness(.85)}.coolrow{display:flex;align-items:center;gap:9px;margin-top:10px}.coolrow .cue{font-size:11px;min-width:85px;color:#c9d7d3;font-weight:700}.track{height:7px;flex:1;background:#0f2529;border-radius:99px;overflow:hidden}.fill{height:100%;width:100%;border-radius:99px;background:var(--mint);transition:background .15s}.status{display:flex;justify-content:space-between;align-items:center;min-height:24px;font-size:13px;color:#d7e2dd;gap:8px}.status strong{color:var(--gold)}.actions{display:flex;gap:8px;justify-content:center}.primary{border:0;border-radius:7px;background:#f1d18e;color:#26322b;font-weight:900;padding:10px 22px}.overlay{position:absolute;inset:0;background:#112d2ade;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border-radius:10px;z-index:10;padding:20px}.overlay[hidden]{display:none}.overlay h2{margin:0 0 8px;font-size:30px;letter-spacing:.05em;color:#f8dc9c}.overlay p{max-width:340px;margin:0 0 18px;font-size:13px;color:#e4ede3;line-height:1.75}.overlay .winner{font-size:44px;font-weight:900;color:#f8dc9c}.help{font-size:12px;color:#b8c7c5;line-height:1.5;text-align:center}.help[hidden]{display:none}@media(max-width:530px){.app{padding:10px 8px;gap:9px}.board-shell{padding:9px 8px 12px}.board{gap:5px}.hand-area{padding:8px 5px}.hand{gap:2px}.tile{border-radius:3px;padding:1px}.hand .pip{border-width:1px}.hand .tile.man{font-size:13px}.hand .tile.honor{font-size:15px}.hand .bird{font-size:17px}.stats{padding:8px 11px}.score,.timer{font-size:22px}.hand-title{font-size:12px}.tool{padding:7px 8px}.board .bird{font-size:30px}}
 .tile{border:0;background:transparent;box-shadow:none;padding:0;border-radius:3px;overflow:visible}.tile img{display:block;width:100%;height:100%;object-fit:contain;pointer-events:none;user-select:none;-webkit-user-drag:none}.tile.selected{outline:2px solid #ffc76a;outline-offset:1px;box-shadow:0 0 12px #f3b66688}.board .tile:not(:disabled):hover{outline:2px solid #f8d487;box-shadow:0 0 10px #f8d48755}.slot,.board .cell{aspect-ratio:99/177}.board{max-width:440px;gap:5px}.hand{max-width:650px;margin:auto}.slot{border-radius:3px}@media(max-width:530px){.board{gap:3px}.hand{gap:2px}}.cpu-pointer{position:absolute;left:0;top:0;z-index:8;pointer-events:none;display:flex;align-items:flex-start;gap:2px;opacity:0;transition:transform .24s cubic-bezier(.2,.75,.3,1),opacity .12s;will-change:transform;filter:drop-shadow(0 2px 2px #0008)}.cpu-pointer.visible{opacity:1}.cpu-pointer .arrow{width:22px;height:30px;background:#ff7771;clip-path:polygon(0 0,100% 62%,57% 65%,75% 100%,52% 100%,35% 70%,0 92%);filter:drop-shadow(0 0 2px white)}.cpu-pointer .name{font-size:10px;font-weight:900;background:#d94a48;color:white;border:1px solid #ffb4a9;border-radius:4px;padding:1px 4px;margin-top:14px;white-space:nowrap}.cpu-pointer.tap .arrow{background:#fff0aa}.board .cell.cpu-target::after{content:"";position:absolute;inset:-2px;border:2px solid #ff7771;border-radius:5px;pointer-events:none;z-index:3}.board .cell.cpu-target.cpu-tap::after{border-color:#fff0aa;box-shadow:0 0 10px #fff0aa}.cursor-cooldown{width:44px;height:44px;border-radius:50%;pointer-events:none;opacity:0;--remaining:0deg;--ring-color:#f5d179;filter:drop-shadow(0 1px 2px #000a);transition:opacity .08s linear}.cursor-cooldown::before,.cursor-cooldown::after{content:"";position:absolute;inset:0;border-radius:50%;mask:radial-gradient(farthest-side,transparent calc(100% - 5px),#000 calc(100% - 4px));-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 5px),#000 calc(100% - 4px))}.cursor-cooldown::before{background:#16272ce0}.cursor-cooldown::after{background:conic-gradient(from 0deg,var(--ring-color) 0deg var(--remaining),transparent var(--remaining) 360deg)}.cursor-cooldown.cooling{opacity:1}.mouse-cooldown{position:fixed;z-index:100;left:0;top:0;transform:translate(-50%,-50%);will-change:left,top}.cpu-cooldown{position:absolute;left:0;top:0;transform:translate(-50%,-50%);--ring-color:#ff8279}.cpu-pointer .arrow,.cpu-pointer .name{position:relative;z-index:1}@media(pointer:coarse){.mouse-cooldown{width:50px;height:50px}}.board,.hand{gap:0}.slot:has(.tile){border:0;background:transparent}.board .tile:not(:disabled):hover{transform:none;z-index:2}.tile.selected{z-index:2}.board .cell{aspect-ratio:99/133;isolation:isolate}.board .cell:nth-child(-n+8){z-index:1}.board .cell:nth-child(n+9):nth-child(-n+16){z-index:2}.board .cell:nth-child(n+17):nth-child(-n+24){z-index:3}.board .cell:nth-child(n+25):nth-child(-n+32){z-index:4}.board .cell:nth-child(n+33){z-index:5;aspect-ratio:99/177}.board .cell .tile{position:absolute;inset:0 auto auto 0;width:100%;height:133.082707%;border-radius:0}.board .cell:nth-child(n+33) .tile{height:100%}.board .cell .tile img{object-fit:fill}.board .cell .empty{height:100%;border-radius:0}.board .cell.cpu-target::after{inset:0 0 0 0;z-index:5}.board .cell .tile:hover{outline-offset:-2px}.hand{grid-template-columns:repeat(13,minmax(0,1fr)) 9px minmax(0,1fr)}.hand .draw-slot{grid-column:15}.hand .draw-slot:has(.tile){outline:0}@media(max-width:530px){.hand{grid-template-columns:repeat(13,minmax(0,1fr)) 5px minmax(0,1fr)}}.board .cell .tile{height:100%;overflow:visible}.board .cell:nth-child(n+33) .tile{height:75.141243%}.board .cell .tile img{position:absolute;top:0;left:0;width:100%;height:133.082707%;pointer-events:none;object-fit:fill}.board .cell:nth-child(n+33).cpu-target::after{bottom:24.858757%}.board-layout{display:grid;grid-template-columns:minmax(80px,112px) minmax(0,440px) minmax(80px,112px);grid-template-areas:"left board right";align-items:center;justify-content:center;gap:10px}.board-layout .board{grid-area:board;width:100%;margin:0}.refill-panel{display:flex;flex-direction:column;gap:7px;min-width:0}.refill-panel.left{grid-area:left}.refill-panel.right{grid-area:right}.refill-panel button{width:100%;border:1px solid #88ac97;background:#204b40;color:#e6f1e8;border-radius:6px;padding:9px 3px;font-size:12px;font-weight:800;line-height:1.25;white-space:nowrap}.refill-panel button:hover:not(:disabled){background:#32695b}.refill-panel .refill-trigger{background:#d8e5ca;color:#142e25;border-color:#b6cfa9;min-height:40px}.refill-panel .refill-trigger.pending{background:#f1ca7a;border-color:#f6ddad;color:#45331b}.refill-panel .refill-trigger:disabled{opacity:.38}.refill-panel .refill-trigger:not(:disabled):hover{background:#f2dda6;color:#233024}@media(max-width:680px){.board-layout{grid-template-columns:1fr 1fr;grid-template-areas:"left right" "board board";gap:8px}.refill-panel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;align-items:stretch}.refill-panel button{font-size:10px;padding:5px 0;border-radius:4px}.refill-panel .refill-trigger{min-height:34px}.board-layout .board{margin:auto}}.refill-panel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.refill-panel .refill-trigger{grid-column:1/-1}.refill-panel button:not(.refill-trigger){background:var(--choice-bg,#204b40);border-color:var(--choice-border,#88ac97);color:var(--choice-ink,#e6f1e8);font-size:13px;padding:8px 2px}.refill-panel button:not(.refill-trigger):hover{background:var(--choice-bg,#204b40);filter:brightness(1.15)}.refill-panel button[data-choice="man"]{--choice-bg:#923e42;--choice-border:#eea6a1;--choice-ink:#fff0ed}.refill-panel button[data-choice="pin"]{--choice-bg:#285b98;--choice-border:#94c3ff;--choice-ink:#f1f7ff}.refill-panel button[data-choice="sou"]{--choice-bg:#28704e;--choice-border:#93dfb0;--choice-ink:#edfff3}.refill-panel button[data-choice="low"]{--choice-bg:#995d21;--choice-border:#f4c17b;--choice-ink:#fff7e9}.refill-panel button[data-choice="mid"]{--choice-bg:#6b479b;--choice-border:#c6adf2;--choice-ink:#f8f2ff}.refill-panel button[data-choice="high"]{--choice-bg:#23797a;--choice-border:#8edee0;--choice-ink:#efffff}@media(max-width:680px){.refill-panel{grid-template-columns:repeat(2,minmax(0,1fr))}.refill-panel button:not(.refill-trigger){font-size:11px;padding:5px 0}}.refill-panel .refill-trigger.pending,.refill-panel .refill-trigger.pending:not(:disabled):hover{position:relative;overflow:hidden;background:linear-gradient(90deg,#f8c654 0%,#f8c654 var(--refill-progress,0%),#a3b6ab var(--refill-progress,0%),#a3b6ab 100%);color:#1a2c25;border-color:#ffd87e;box-shadow:inset 0 0 0 1px #26382a3b}.refill-panel .refill-trigger.pending::after{content:"";position:absolute;bottom:0;left:0;width:var(--refill-progress,0%);height:3px;background:#f7f1bd;pointer-events:none}.cpu-level{color-scheme:dark;cursor:pointer;max-width:115px}.cpu-level option{background:#243942;color:#ddedeb}@media(max-width:530px){.cpu-level{max-width:93px;padding:7px 5px}.tools{gap:4px}.brand{font-size:17px}.brand small{margin-left:3px}}.player-title{position:relative;min-height:34px}.claim-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);min-width:142px;max-width:55%;border:2px solid #fff2b6;border-radius:8px;padding:5px 16px;background:linear-gradient(110deg,#ffda71,#fff1b3,#e9a72c);color:#44310c;font-size:17px;font-weight:1000;letter-spacing:.08em;box-shadow:0 0 14px #ffe499b3,0 3px 0 #b4822c;animation:claimPulse .85s ease-in-out infinite alternate;z-index:4;white-space:nowrap}.claim-btn[hidden]{display:none}.claim-btn:hover{filter:brightness(1.1)}@keyframes claimPulse{from{box-shadow:0 0 7px #ffe49999,0 3px 0 #b4822c}to{box-shadow:0 0 24px 3px #ffe499b3,0 3px 0 #b4822c}}.win-rays{display:none;position:absolute;inset:-45%;pointer-events:none;background:repeating-conic-gradient(from 15deg,transparent 0deg 12deg,#ffe79a9c 13deg 15deg,transparent 16deg 29deg);mask:radial-gradient(circle,#000 5%,#0009 25%,transparent 60%);-webkit-mask:radial-gradient(circle,#000 5%,#0009 25%,transparent 60%)}.overlay.celebrate-player,.overlay.celebrate-cpu{overflow:hidden;background:radial-gradient(ellipse at center,#6a5326ef 0%,#193d32f5 66%)}.overlay.celebrate-cpu{background:radial-gradient(ellipse at center,#6b3837ef 0%,#193735f5 66%)}.overlay.celebrate-player .win-rays,.overlay.celebrate-cpu .win-rays{display:block;animation:winBurst .95s ease-out both}.overlay.celebrate-player h2,.overlay.celebrate-cpu h2{z-index:1;font-size:clamp(31px,7vw,56px);font-weight:1000;text-shadow:0 0 14px #ffe2a8a0,0 3px 0 #71501b;animation:winTitle .55s cubic-bezier(.15,.8,.25,1.2) both}.win-award{z-index:1;font-size:35px;color:#fff4b4;font-weight:1000;letter-spacing:.05em;animation:winTitle .6s .12s both;margin-bottom:10px}.win-award[hidden]{display:none}.overlay p,.overlay .primary{position:relative;z-index:1}.hand-area.victory{border-color:#ffe7a0;box-shadow:0 0 20px #f3cd6a88;animation:handFlash .9s ease-out}.hand-area.victory .tile img{filter:drop-shadow(0 0 4px #ffdc70)}@keyframes winBurst{0%{transform:scale(.25) rotate(-15deg);opacity:0}25%{opacity:.95}100%{transform:scale(1.2) rotate(12deg);opacity:.25}}@keyframes winTitle{0%{opacity:0;transform:scale(.6)}75%{opacity:1;transform:scale(1.08)}100%{opacity:1;transform:scale(1)}}@keyframes handFlash{0%{filter:brightness(1)}20%{filter:brightness(1.55)}100%{filter:brightness(1)}}@media(prefers-reduced-motion:reduce){.claim-btn,.win-rays,.win-award,.overlay h2,.hand-area.victory{animation:none!important}}.stat .streak-label{color:#eac683;font-size:11px;font-weight:800;letter-spacing:0;min-height:16px}.overlay .win-award{font-variant-numeric:tabular-nums;font-size:clamp(28px,6vw,46px);white-space:nowrap}.overlay.celebrate-player p,.overlay.celebrate-cpu p{max-width:95%;white-space:pre-line;line-height:1.65;font-size:13px}.score{font-size:clamp(19px,3.4vw,27px)}@media(max-width:530px){.stat .streak-label{font-size:10px}.score{font-size:19px}}.refill-range-digits{display:inline-flex;align-items:center;justify-content:center;gap:1px}.refill-range-digits .range-digit{position:relative;display:inline-block;width:.8em;line-height:1.2}.range-digit.sold{color:#f2e8e5a0}.range-digit.sold::after{content:"×";position:absolute;inset:0;display:grid;place-items:center;color:#ff695d;font-size:1.55em;font-weight:1000;line-height:1;text-shadow:0 1px 2px #240e0a,0 0 1px #fff0ed;transform:translateY(-1px);pointer-events:none}.refill-panel .refill-trigger.pending:disabled{opacity:1;cursor:default}.board .cell.refill-new .tile img{animation:refillPop 1.45s cubic-bezier(.2,.75,.25,1) var(--new-offset,0ms) both;transform-origin:50% 45%}.refill-glow{position:absolute;pointer-events:none;inset:0;z-index:7;border:3px solid #fff4a0;border-radius:4px;box-shadow:0 0 10px 3px #ffdb4a,inset 0 0 11px #fff7c1;animation:refillGlow 1.45s ease-out var(--new-offset,0ms) both}.board .cell:nth-child(n+33) .refill-glow{bottom:24.858757%}@keyframes refillPop{0%{opacity:.35;transform:translateY(-8px) scale(.72);filter:brightness(2)}17%{opacity:1;transform:translateY(0) scale(1.09);filter:brightness(1.6)}34%{transform:scale(1);filter:brightness(1.18)}100%{opacity:1;transform:none;filter:none}}@keyframes refillGlow{0%{opacity:0;transform:scale(.8)}12%{opacity:1;transform:scale(1.03)}46%{opacity:.85;transform:scale(1)}85%{opacity:.35}100%{opacity:0;transform:none}}@media(prefers-reduced-motion:reduce){.board .cell.refill-new .tile img{animation:none}.refill-glow{animation:refillGlow 1.45s ease-out var(--new-offset,0ms) both}}.board-shell .central-stats{width:100%;max-width:684px;margin:0 auto 10px;padding:5px 10px 8px;gap:8px;border:0;border-bottom:1px solid #92b8a16b;border-radius:0;background:transparent;box-shadow:none}.central-stats .stat{gap:2px}.central-stats .stat:first-child{align-items:flex-start}.central-stats .stat:last-child{align-items:flex-end}.central-stats .score{font-size:clamp(20px,3.9vw,30px);line-height:1.15}.central-stats .timer{font-size:28px;line-height:1.2;display:flex;flex-direction:column;align-items:center;gap:1px}.central-stats .central-count{color:#c7d9cd;font-size:10px;font-weight:650;letter-spacing:.025em;white-space:nowrap}.central-stats .label{font-size:10px}.board-stage{position:relative}.board-stage .overlay{inset:0;border-radius:8px}.central-stats .stat>span{color:#e4eee6}.central-stats .stat .streak-label{color:#f6d68f}@media(max-width:530px){.board-shell .central-stats{padding:3px 3px 7px;margin-bottom:7px;gap:4px}.central-stats .score{font-size:19px}.central-stats .timer{font-size:23px}.central-stats .streak-label{font-size:9px}.central-stats .central-count{font-size:9px}}.board .cell .tile:not(.can-pick):hover{outline:0;box-shadow:none;transform:none;cursor:not-allowed}.board .cell .tile.can-pick{cursor:pointer}.board .cell .tile.can-pick:is(:hover,:focus-visible){outline:0;box-shadow:none;transform:none}.board .cell .tile.can-pick:is(:hover,:focus-visible)::after{content:"";position:absolute;inset:1px;z-index:6;border:3px solid #91f4cc;border-radius:3px;box-shadow:inset 0 0 0 1px #176448,0 0 7px #72edbe;pointer-events:none}.hand .tile:not(:disabled):not(.selected):hover{outline:2px solid #91f4cc;outline-offset:-2px;z-index:2}.score-hand-title{min-height:28px;margin-bottom:5px;gap:6px}.hand-heading{display:flex;align-items:baseline;gap:8px;white-space:nowrap}.hand-score{display:flex;align-items:baseline;justify-content:flex-end;gap:4px;font-variant-numeric:tabular-nums;white-space:nowrap;min-width:0}.hand-score b{font-size:clamp(20px,3.6vw,26px);font-weight:950;line-height:1.1}.hand-score em{font-size:11px;font-style:normal}.hand-score .streak-label{font-size:10px;color:#efd28b;font-weight:700;margin-right:3px}.hand-score .streak-label[hidden]{display:none}.board-time{display:flex;align-items:center;justify-content:center;margin:0 auto 6px;min-height:25px;color:#e2efdf;font-size:21px;font-weight:850;font-variant-numeric:tabular-nums;letter-spacing:.04em}.board-time [hidden]{display:none}.player-title .claim-btn{min-width:110px;max-width:30%;padding:5px 8px;font-size:16px}@media(max-width:530px){.hand-heading{font-size:11px;gap:3px}.hand-heading .count{font-size:10px}.hand-score b{font-size:18px}.hand-score .streak-label{font-size:9px}.score-hand-title{min-height:27px}.player-title .claim-btn{font-size:13px;min-width:65px;max-width:22%;padding:4px 4px}.board-time{font-size:19px;min-height:22px}}.board-layout{align-items:stretch}.board-side{position:relative;display:flex;justify-content:center;align-items:center;min-width:0}.board-side.left{grid-area:left}.board-side.right{grid-area:right}.board-side>.refill-panel{width:100%;min-width:0}.board-side .side-score{position:absolute;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:3px;pointer-events:none;z-index:12;padding:6px 0;text-align:center}.board-side.left .side-score{top:8px}.board-side.right .side-score{bottom:8px}.side-score-label{font-size:11px;color:#c7dbd3;font-weight:750;white-space:nowrap}.side-score-label .count{font-size:10px;color:#9fb9ad;margin-left:2px}.side-score-points{display:flex;align-items:baseline;justify-content:center;gap:2px;white-space:nowrap;line-height:1.1}.side-score-points b{font-size:clamp(17px,2.7vw,23px);font-weight:950;font-variant-numeric:tabular-nums}.side-score-points em{font-size:10px;font-style:normal}.side-score .streak-label{font-size:10px;color:#f1d18e;font-weight:750}.side-score .streak-label[hidden]{display:none}.side-score .claim-btn{position:static;transform:none;max-width:none;min-width:0;width:100%;padding:6px 1px;font-size:14px;margin-bottom:7px;pointer-events:auto}.hand-area{padding:6px 12px}.app{gap:8px}@media(max-width:680px){.board-side{flex-direction:column;gap:4px;justify-content:flex-start}.board-side .side-score{position:static;padding:2px 0;gap:1px;min-height:40px;z-index:12}.board-side.right .side-score{order:-1}.side-score-label{font-size:10px}.side-score-points b{font-size:19px}.side-score .claim-btn{width:auto;min-width:76px;padding:3px 6px;margin:0;font-size:12px}.hand-area{padding:4px 5px}.app{gap:7px}}.side-score .side-timer{--time-progress:360deg;--time-color:#f2d07d;position:relative;display:grid;place-items:center;width:65px;height:65px;min-height:0;flex:none;margin:0 auto 7px;border-radius:50%;border:0;background:radial-gradient(circle closest-side,#173d34 0 80%,transparent 81%),conic-gradient(from 0deg,var(--time-color) 0deg var(--time-progress),#52736b var(--time-progress) 360deg);color:#fff0ca;font-size:18px;font-weight:900;letter-spacing:0;font-variant-numeric:tabular-nums;box-shadow:0 0 0 1px #b1cabb4c}.side-score .side-timer.urgent{--time-color:#ff7771;color:#ffb8a8}.side-timer [hidden]{display:none}.side-score .claim-btn{margin-bottom:2px}@media(max-width:680px){.board-side.right .side-score{display:grid;grid-template-columns:43px auto;column-gap:7px;row-gap:1px;align-items:center;text-align:left}.side-score .side-timer{grid-column:1;grid-row:1/4;width:43px;height:43px;margin:0;font-size:13px}.side-score .side-score-label,.side-score .side-score-points,.side-score .streak-label{grid-column:2;justify-content:flex-start;text-align:left}.board-side.right .side-score .claim-btn{grid-column:1/-1;grid-row:4;margin:3px auto 0}.side-score .streak-label[hidden]{display:none}}.dora-display{position:absolute;top:7px;left:0;right:0;z-index:12;display:flex;flex-direction:column;align-items:center;gap:4px;pointer-events:none}.dora-label{font-size:11px;font-weight:850;color:#f5d88a;letter-spacing:.06em}.dora-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,37px));justify-content:center;gap:2px 3px;max-width:100%}.dora-tiles[data-count="1"]{grid-template-columns:minmax(0,37px)}.dora-tiles img{display:block;width:100%;height:auto;aspect-ratio:99/177;filter:drop-shadow(0 0 4px #f4d66b66);border-radius:3px;pointer-events:none}.dora-display[hidden]{display:none}@media(max-width:680px){.dora-display{position:static;order:-2;flex-direction:row;justify-content:center;min-height:33px;gap:3px}.dora-label{font-size:10px}.dora-tiles,.dora-tiles[data-count="1"]{display:flex;gap:2px}.dora-tiles img{width:20px;max-height:36px;object-fit:contain;aspect-ratio:99/177}}.tile.dora-tile::before{content:"";position:absolute;inset:1px;border:2px solid #ffcf4e;border-radius:3px;z-index:3;box-shadow:inset 0 0 7px 2px #ffce536b,0 0 6px 1px #ffd44a;pointer-events:none}.tile.dora-tile img{filter:brightness(1.06) drop-shadow(0 0 3px #ffd352b5)}.dora-tiles img{filter:brightness(1.08) drop-shadow(0 0 5px #ffcc45) drop-shadow(0 0 3px #ffed9b);outline:1.5px solid #ffcf4e;outline-offset:-2px}.board .cell.refill-new .tile.dora-tile::before{border-color:#ffdb72}.tile.dora-tile.selected::before{inset:3px}.blackout-card{position:absolute;left:0;right:0;bottom:9px;z-index:7;background:linear-gradient(150deg,#33435a,#151c2f);border:1px solid #a4b4d8;border-radius:8px;box-shadow:0 3px 6px #0005;color:#e6ecff;font-size:13px;font-weight:900;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:7px 2px;min-height:60px;letter-spacing:.05em}.blackout-card .blackout-symbol{font-size:24px;line-height:1;color:#f9d971;text-shadow:0 0 8px #f4d67188}.blackout-card:not(:disabled):hover{background:linear-gradient(150deg,#465987,#202943);border-color:#f3d47b}.blackout-card:disabled{opacity:.45;cursor:default}#blackoutMask{position:fixed;inset:0;z-index:95;pointer-events:none;background:radial-gradient(circle at var(--light-x,50vw) var(--light-y,50vh),transparent 0 48px,rgba(0,0,0,.16) 57px,rgba(0,0,0,.75) 76px,#000 94px,#000 100%)}#blackoutMask[hidden]{display:none}@media(max-width:680px){.blackout-card{position:static;min-height:30px;width:100%;flex-direction:row;padding:3px 5px;gap:3px;font-size:11px}.blackout-card .blackout-symbol{font-size:15px}#blackoutMask{background:radial-gradient(circle at var(--light-x,50vw) var(--light-y,50vh),transparent 0 42px,rgba(0,0,0,.2) 53px,rgba(0,0,0,.8) 71px,#000 86px,#000 100%)}}#doraPlus{width:100%;min-height:36px;background:#76551e;color:#fff4c9;border:1px solid #e6bc55;border-radius:6px;font-weight:bold;cursor:pointer}#doraPlus:disabled{opacity:.45;cursor:default}
@@ -17,7 +17,7 @@
 @media(max-width:380px){.brand{font-size:13px}.top .tools>.tool{font-size:9px;padding:5px 4px}.top .tools>.cpu-level{max-width:66px;padding:5px 1px}}
 
 
-/* v0.54: Tile sprites rendered from the authentic Mahjong37_Carved GLB
+/* v0.58: Tile sprites rendered from the authentic Mahjong37_Carved GLB
    models used by Haitsume. No simulated CSS body or legacy tile artwork. */
 .board{gap:2px}
 .hand{gap:1px}
@@ -42,7 +42,7 @@
 @media(prefers-reduced-motion:reduce){.board .cell.refill-new .tile .tile-model{animation:none}}
 
 
-/* v0.54: keep the timer, refill button and win button in normal flow.
+/* v0.58: keep the timer, refill button and win button in normal flow.
    On short boards the sidebar grows instead of overlapping. */
 @media (min-width:681px){
  .board-layout>.board{align-self:center;align-content:start}
@@ -57,7 +57,7 @@
 }
 
 
-/* v0.54 illustrated, on-demand rules guide. */
+/* v0.58 illustrated, on-demand rules guide. */
 .rules-dialog{color:#eff6f2;background:#132b2d;border:1px solid #55766a;border-radius:15px;width:min(920px,calc(100vw - 24px));max-width:none;max-height:min(88vh,900px);padding:0;margin:auto;overflow:auto;box-shadow:0 20px 80px #0009;overscroll-behavior:contain;scrollbar-color:#54766a #132b2d}
 .rules-dialog:not([open]){display:none}
 .rules-dialog::backdrop{background:#071413dc}
@@ -139,7 +139,7 @@
 @media(max-width:360px){.rule-flow{gap:5px}.rule-tile{width:23px}.rule-demo>span{font-size:10px}.rule-arrow{font-size:19px}.rule-combo{gap:6px}.rule-combo b{font-size:20px}}
 
 
-/* v0.54 guided, no-clock first-play tutorial. */
+/* v0.58 guided, no-clock first-play tutorial. */
 .tutorial-guide{position:sticky;top:4px;z-index:21;display:flex;flex-direction:column;gap:9px;background:#193c36;border:1px solid #79c6a0;border-radius:11px;padding:10px 15px 12px;box-shadow:0 5px 14px #0005}
 .tutorial-guide[hidden],.tutorial-next[hidden],.tutorial-replay[hidden]{display:none!important}
 .tutorial-head{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;font-weight:800;color:#a5d7b9}
@@ -172,7 +172,7 @@ body.tutorial-mode #boardTime.side-timer{font-size:15px;--time-color:#8bcbb3;col
 @media(prefers-reduced-motion:reduce){body.tutorial-mode .tutorial-target{animation:none}.tutorial-track span{transition:none}}
 
 
-/* v0.54: prominent title entry and streamlined room lobby. */
+/* v0.58: prominent title entry and streamlined room lobby. */
 .title-online[hidden],.net-choice[hidden],.net-waiting[hidden]{display:none!important}
 .title-online{background:#8cddbb;border:1px solid #bfefd2;border-radius:8px;padding:11px 20px;color:#133d30;font-size:17px;font-weight:900;cursor:pointer;min-width:170px;box-shadow:0 2px 8px #0003}
 .title-online:hover{filter:brightness(1.08)}
@@ -213,7 +213,7 @@ body.tutorial-mode #boardTime.side-timer{font-size:15px;--time-color:#8bcbb3;col
 @media(max-width:350px){.net-choice{grid-template-columns:1fr;gap:6px}.net-choice-card{padding:7px;gap:3px}.net-choice-card p{min-height:0}.net-lobby-inner{gap:5px}}
 
 
-/* v0.54: large illuminated push-button, centered over the board. */
+/* v0.58: large illuminated push-button, centered over the board. */
 .claim-prompt[hidden],.claim-prompt .claim-btn[hidden],.claim-cancel[hidden]{display:none!important}
 .board-layout{position:relative}
 .claim-prompt{position:absolute;grid-area:board;inset:0;z-index:9;display:grid;place-items:center;pointer-events:none;isolation:isolate}
@@ -279,8 +279,46 @@ body.cpu-paused .app{visibility:hidden}body.cpu-paused{overflow:hidden}
 #nowSong,#settings .current{color:#ffda89}#nowSong{margin:10px 0;font-size:13px}
 #settings summary{cursor:pointer}#settings small{display:block;font-size:11px;margin-top:14px}
 @media(max-width:680px){#audioSettings{font-size:18px;min-width:30px;min-height:27px;padding:4px 5px}}
+.cpu-config-tool{font-variant-numeric:tabular-nums;line-height:1.1;text-align:center}
+#cpuSpeedLabel{margin-left:5px;color:#f5d18a}
+#cpuConfigBtn[hidden]{display:none!important}
+.cpu-config-dialog{margin:auto;width:min(390px,calc(100vw - 28px));padding:24px;color:#eaf2ee;background:#172a30;border:1px solid #607b72;border-radius:16px;box-shadow:0 12px 50px #0008}
+.cpu-config-dialog::backdrop{background:#0d191eec}
+.cpu-config-dialog:not([open]){display:none}
+.cpu-config-dialog h2{margin:0 0 20px;font-size:23px}
+.cpu-config-dialog label{display:block;font-size:14px;font-weight:700;margin-bottom:8px}
+.cpu-config-dialog select{width:100%;font:inherit;color:#eaf2ee;background:#243942;border:1px solid #607b72;border-radius:7px;padding:10px}
+.cpu-speed-head{display:flex;align-items:center;justify-content:space-between;margin-top:22px}
+#cpuSpeedValue{color:#f5d18a;font-size:26px;font-weight:900;font-variant-numeric:tabular-nums}
+.cpu-speed-slider{display:grid;grid-template-columns:42px minmax(0,1fr) 42px;gap:10px;align-items:center;margin:12px 0 5px}
+.cpu-speed-slider input{width:100%;accent-color:#f4cc7f;margin:0;cursor:pointer}
+.cpu-speed-slider button{height:42px;font-size:23px;padding:0}
+.cpu-speed-scale{display:flex;justify-content:space-between;color:#a9c2bd;font-size:12px}
+#cpuSpeedEstimate{color:#bbd0c9;font-size:13px;text-align:center;margin:15px 0 20px}
+.cpu-config-actions{display:flex;gap:8px}
+.cpu-config-actions button{flex:1;min-height:42px}
+.cpu-config-actions .primary{font-size:15px;min-width:0;padding:8px 12px}
+@media(max-width:680px){.cpu-config-tool span{display:block}#cpuSpeedLabel{margin:2px 0 0;font-size:10px}.top .tools>.cpu-config-tool{padding:3px 5px}}
+/* Round transition: use the existing next-board control to avoid extra vertical space. */
+#start.next-countdown{min-width:190px;max-width:95%;font-size:clamp(13px,3.4vw,17px);font-variant-numeric:tabular-nums;overflow:hidden;padding:10px 15px 13px;white-space:nowrap}
+#start.next-countdown::after{content:"";position:absolute;inset:auto 0 0;height:5px;background:#5e8d72;transform-origin:left;transform:scaleX(var(--next-progress,1))}
+#start.next-countdown:disabled{opacity:1;color:#26322b;cursor:default}
+@media(max-width:350px){#start.next-countdown{min-width:164px;padding-inline:10px}}
+/* Match-end actions occupy a single flexible row, including a win-only share link. */
+.overlay-actions{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;max-width:100%;position:relative;z-index:1}
+#shareWin[hidden]{display:none!important}
+#shareWin{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:9px 16px;border:1px solid #aebdb9;border-radius:7px;background:#111b20;color:#fff;font-size:14px;font-weight:800;text-decoration:none;white-space:nowrap}
+#shareWin:hover{background:#263c45}
+#shareWin:focus-visible{outline:3px solid #ffc36e;outline-offset:3px}
+@media(max-width:540px){#shareWin{font-size:12px;min-height:36px;padding:8px 12px}.overlay-actions{gap:6px}}
+/* Keep the winning hand and score visible while holding the round transition. */
+#pauseRound[hidden]{display:none!important}
+#pauseRound{min-height:40px;padding:8px 12px;white-space:nowrap;font-size:13px;background:#263d40;color:#f4e5bb;border:1px solid #baa87c}
+#pauseRound[aria-pressed="true"]{background:#efd39a;color:#302819;border-color:#ffe9b8}
+#start.next-countdown.is-paused::after{background:#e2a43f}
+@media(max-width:540px){#pauseRound{font-size:12px;min-height:36px;padding:7px 9px}}
 </style></head><body><main class="app">
-<header class="top"><div class="brand">アガリDASH！<small>v0.54</small></div><div class="tools"><button class="tool audioBtn" id="audioSettings" type="button" aria-label="サウンド設定">♪</button><button class="tool cpu-pause-tool" id="pauseCpu" type="button" hidden aria-haspopup="dialog">Ⅱ 一時停止</button><button class="tool" id="backTitle" hidden>タイトルに戻る</button><select class="tool cpu-level" id="cpuLevel" aria-label="CPUの難易度"><option value="easy">CPU 雀豪</option><option value="normal" selected>CPU 雀聖</option><option value="hard">CPU 魂天</option></select><button class="tool" id="onlineBtn">対人戦</button><span class="tool" id="netRoomTag" hidden></span><button class="tool" id="helpBtn" aria-controls="help" aria-haspopup="dialog" aria-expanded="false">ルール</button><button class="tool" id="resetMatch">最初から</button></div></header>
+<header class="top"><div class="brand">アガリDASH！<small>v0.58</small></div><div class="tools"><button class="tool audioBtn" id="audioSettings" type="button" aria-label="サウンド設定">♪</button><button class="tool cpu-pause-tool" id="pauseCpu" type="button" hidden aria-haspopup="dialog">Ⅱ 一時停止</button><button class="tool" id="backTitle" hidden>タイトルに戻る</button><button type="button" class="tool cpu-config-tool" id="cpuConfigBtn" aria-haspopup="dialog" aria-label="CPU設定"><span id="cpuRankLabel">CPU 雀聖</span><span id="cpuSpeedLabel">×1.00</span></button><button class="tool" id="onlineBtn">対人戦</button><span class="tool" id="netRoomTag" hidden></span><button class="tool" id="helpBtn" aria-controls="help" aria-haspopup="dialog" aria-expanded="false">ルール</button><button class="tool" id="resetMatch">最初から</button></div></header>
 
 <section id="tutorialGuide" class="tutorial-guide" hidden aria-label="チュートリアル">
  <div class="tutorial-head"><span>チュートリアル <b id="tutorialProgress">1 / 8</b></span><button type="button" id="tutorialSkip" class="tutorial-skip">スキップ</button></div>
@@ -296,7 +334,7 @@ body.cpu-paused .app{visibility:hidden}body.cpu-paused{overflow:hidden}
    <button class="claim-btn" id="claimWin" type="button" hidden><span>アガリ！</span></button>
    <button type="button" class="claim-cancel" id="claimCancel" aria-label="アガリボタンを閉じる" title="手牌を交換すると再表示されます">キャンセル</button>
  </div>
-</div></div><div class="cpu-pointer" id="cpuPointer" aria-hidden="true"><span class="cursor-cooldown cpu-cooldown" id="cpuRing"></span><span class="arrow"></span><span class="name">CPU</span></div><div class="overlay" id="overlay"><div class="win-rays" aria-hidden="true"></div><h2 id="overlayTitle">牌を取り合え！</h2><div id="winAward" class="win-award" hidden>+1 点</div><p id="overlayText">中央の40枚から牌を選び、14枚のアガリ形を先に完成させよう。</p><button id="start" class="primary">CPU対戦開始</button><button type="button" id="titleOnline" class="title-online" hidden>オンライン対戦</button><button type="button" id="tutorialReplay" class="tutorial-replay" hidden>チュートリアル</button></div>
+</div></div><div class="cpu-pointer" id="cpuPointer" aria-hidden="true"><span class="cursor-cooldown cpu-cooldown" id="cpuRing"></span><span class="arrow"></span><span class="name">CPU</span></div><div class="overlay" id="overlay"><div class="win-rays" aria-hidden="true"></div><h2 id="overlayTitle">牌を取り合え！</h2><div id="winAward" class="win-award" hidden>+1 点</div><p id="overlayText">中央の40枚から牌を選び、14枚のアガリ形を先に完成させよう。</p><div class="overlay-actions"><button id="start" class="primary">CPU対戦開始</button><button type="button" class="tool" id="pauseRound" hidden aria-pressed="false">Ⅱ 一時停止</button><a id="shareWin" hidden target="_blank" rel="noopener noreferrer">𝕏 結果をポスト</a></div><button type="button" id="titleOnline" class="title-online" hidden>オンライン対戦</button><button type="button" id="tutorialReplay" class="tutorial-replay" hidden>チュートリアル</button></div>
 <div id="netLobby" class="net-lobby" hidden>
  <div class="net-lobby-inner">
   <div class="net-lobby-head"><h2>オンライン対戦</h2><span>2人対戦</span></div>
@@ -343,6 +381,16 @@ body.cpu-paused .app{visibility:hidden}body.cpu-paused{overflow:hidden}
  <div class="pause-time" id="cpuPauseTime">2:00</div>
  <p class="pause-note">時間・牌の入れ替え・CPUの操作を停止しています。</p>
  <button type="button" id="resumeCpu" autofocus>対戦を再開</button>
+</dialog>
+<dialog class="cpu-config-dialog" id="cpuConfig" aria-labelledby="cpuConfigHeading">
+ <h2 id="cpuConfigHeading">CPU設定</h2>
+ <label for="cpuLevel">難易度</label>
+ <select class="tool cpu-level" id="cpuLevel" aria-label="CPUの難易度"><option value="easy">CPU 雀豪</option><option value="normal" selected>CPU 雀聖</option><option value="hard">CPU 魂天</option></select>
+ <div class="cpu-speed-head"><label for="cpuSpeed">速度倍率</label><output id="cpuSpeedValue" for="cpuSpeed">×1.00</output></div>
+ <div class="cpu-speed-slider"><button type="button" class="tool" id="cpuSpeedMinus" aria-label="速度を0.05下げる">−</button><input id="cpuSpeed" type="range" min="0.5" max="2" step="0.05" value="1"><button type="button" class="tool" id="cpuSpeedPlus" aria-label="速度を0.05上げる">＋</button></div>
+ <div class="cpu-speed-scale"><span>0.50倍・遅い</span><span>2.00倍・速い</span></div>
+ <p id="cpuSpeedEstimate"></p>
+ <div class="cpu-config-actions"><button type="button" class="tool" id="cpuSpeedReset">標準速度に戻す</button><button type="button" class="primary" id="cpuConfigDone">閉じる</button></div>
 </dialog>
 <dialog class="rules-dialog" id="help" aria-labelledby="rulesHeading">
   <div class="rules-header">
@@ -559,7 +607,13 @@ function shanten(h){const c=counts(h);let best=8;function dfs(i,m,p,t){while(i<3
  dfs(0,0,0,0);let distinct=c.filter(Boolean).length,pair=c.filter(x=>x>=2).length;best=Math.min(best,6-pair+Math.max(0,7-distinct));const o=[0,8,9,17,18,26,27,28,29,30,31,32,33];return Math.min(best,13-o.filter(i=>c[i]).length-(o.some(i=>c[i]>=2)?1:0))}
 function shapeValue(h,remaining){const c=counts(h),r=counts(remaining);let v=0;for(let i=0;i<34;i++)if(c[i]){v+=Math.min(c[i],3)*.04;v+=c[i]>=2?.4:0;v+=c[i]===4?-.25:0;v+=r[i]*.11;if(i<27)for(const d of [-2,-1,1,2])if(i%9+d>=0&&i%9+d<9)v+=(c[i+d]? .13:0)+r[i+d]*.035}return v}
 const REFILL_COOLDOWN=5000,REFILL_SIZE=5;const newTiles=new Map();const refill=[{suit:0,range:0,due:0},{suit:2,range:2,due:0}];
-const CPU_LEVELS={easy:{min:2200,max:3000,claim:1500,variation:.40,window:11},normal:{min:1450,max:2100,claim:1000,variation:.18,window:2.5},hard:{min:800,max:1150,claim:550,variation:0,window:0}};let cpuLevel="normal";function cpuThinkDelay(){const lv=CPU_LEVELS[cpuLevel];return lv.min+Math.random()*(lv.max-lv.min)}
+const CPU_LEVELS={easy:{min:2200,max:3000,claim:1500,variation:.40,window:11},normal:{min:1450,max:2100,claim:1000,variation:.18,window:2.5},hard:{min:800,max:1150,claim:550,variation:0,window:0}};let cpuLevel="normal",cpuSpeed=1;
+function normalizeCpuSpeed(v){v=Number(v);return Number.isFinite(v)&&v>0?Math.max(.5,Math.min(2,Math.round(v*20)/20)):1}
+try{cpuSpeed=normalizeCpuSpeed(localStorage.getItem('adCpuSpeed55')??1)}catch{}
+function cpuThinkDelay(){const lv=CPU_LEVELS[cpuLevel];return (lv.min+Math.random()*(lv.max-lv.min))/cpuSpeed}
+function cpuClaimDelay(){return CPU_LEVELS[cpuLevel].claim/cpuSpeed}
+function cpuPlanLead(){return 500/cpuSpeed}
+function cpuPlanDuration(){return 280/cpuSpeed}
 const BLACKOUT_MS=3000;let blackoutUntil=0,blackoutUsed=false,cpuSight=-1;
 let cpuClaimAt=0;
 let cpuPlan=null,cpuCursor=-1,cpuTapUntil=0,cpuPlanAt=0;
@@ -569,9 +623,26 @@ function renderDora(){const el=$("doraTiles"),key=doraTiles.join(",");if(el.data
 let streaks=[0,0];
 let claimDismissed=false;
 let board=[], hands=[[],[]], scores=[0,0], selected=null, next=[0,0], round=1, endAt=0, active=false, started=false, finishing=false, matchEnded=false, resetAt=0, pauseAt=null;
-let manualPauseAt=null,manualPauseWasActive=false;
+let manualPauseAt=null,manualPauseWasActive=false,resultPauseInline=false;
 function canPauseCpu(){return tutorialStep<0&&!netMode&&started&&!matchEnded&&(active||finishing)}
-function pauseCpu(){
+function syncRoundPauseUi(){
+ const paused=resultPauseInline;
+ $('pauseRound').textContent=paused?'▶ 再開':'Ⅱ 一時停止';
+ $('pauseRound').setAttribute('aria-pressed',String(paused));
+ $('pauseCpu').textContent=paused?'▶ 再開':'Ⅱ 一時停止';
+ $('start').classList.toggle('is-paused',paused);
+}
+function toggleResultPause(){
+ if(!canPauseCpu()||!finishing||!resetAt)return;
+ if(resultPauseInline){resumeCpu();return}
+ if(manualPauseAt!==null)return;
+ const now=performance.now();
+ if(now>=resetAt)return;
+ manualPauseAt=now;manualPauseWasActive=active;active=false;resultPauseInline=true;
+ pauseAudio();syncRoundPauseUi();updateNextCountdown(resetAt,now);
+}
+function pauseCpu(config=false){
+ if(config!==true&&finishing){toggleResultPause();return}
  if(!canPauseCpu()||manualPauseAt!==null)return;
  const now=performance.now();
  if(!finishing&&now>=endAt){finishMatch();return}
@@ -579,7 +650,7 @@ function pauseCpu(){
  const seconds=Math.max(0,Math.ceil((endAt-(finishing&&pauseAt!==null?pauseAt:now))/1000));
  $('cpuPauseTime').textContent=Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');
  document.body.classList.add('cpu-paused');pauseAudio();
- $('cpuPauseDialog').showModal();
+ $(config===true?'cpuConfig':'cpuPauseDialog').showModal();
 }
 function shiftCpuPauseClocks(dt){
  endAt+=dt;
@@ -595,17 +666,24 @@ function shiftCpuPauseClocks(dt){
 }
 function resumeCpu(){
  if(manualPauseAt===null)return;
+ const fromResult=resultPauseInline;resultPauseInline=false;
  const dt=Math.max(0,performance.now()-manualPauseAt);
  shiftCpuPauseClocks(dt);
  active=manualPauseWasActive;manualPauseAt=null;manualPauseWasActive=false;
+ if(active&&!netMode&&tutorialStep<0&&!finishing&&!matchEnded)recordCpuMatchSettings();
  document.body.classList.remove('cpu-paused');resumeAudio();
+ const fromConfig=$('cpuConfig').open;
+ if(fromConfig)$('cpuConfig').close();
  if($('cpuPauseDialog').open)$('cpuPauseDialog').close();
- render();refreshRefill();$('pauseCpu').focus({preventScroll:true});
+ render();refreshRefill();syncRoundPauseUi();
+ if(fromResult&&finishing)updateNextCountdown(resetAt,performance.now());
+ $(fromResult?'pauseRound':fromConfig?'cpuConfigBtn':'pauseCpu').focus({preventScroll:true});
 }
 $('pauseCpu').onclick=pauseCpu;
+$('pauseRound').onclick=toggleResultPause;
 $('resumeCpu').onclick=resumeCpu;
 $('cpuPauseDialog').addEventListener('cancel',e=>{e.preventDefault();resumeCpu()});
-function fresh(now=performance.now(),resetClock=false){claimDismissed=false;blackoutUntil=0;blackoutUsed=false;cpuSight=-1;$("blackoutMask").hidden=true;newTiles.clear();cpuClaimAt=0;$("playerHandArea").classList.remove("victory");$("cpuHandArea").classList.remove("victory");$("overlay").classList.remove("celebrate-player","celebrate-cpu");$("winAward").hidden=true;for(const r of refill)r.due=0;cpuPlan=null;cpuCursor=-1;cpuTapUntil=0;cpuPlanAt=0;$("cpuPointer").classList.remove("visible","tap");board=randomBoard();setDora([Math.floor(Math.random()*34)]);hands=[[],[]];selected=null;next=[now,now+cpuThinkDelay()];if(!started||resetClock)endAt=now+ROUND;else if(finishing&&pauseAt!==null)endAt+=Math.max(0,now-pauseAt);pauseAt=null;resetAt=0;finishing=false;matchEnded=false;active=true;started=true;$('overlay').hidden=true;render();status('中央の牌をクリックして取得')}
+function fresh(now=performance.now(),resetClock=false){clearNextCountdown();hideWinShare();if(tutorialStep<0&&!netMode)recordCpuMatchSettings(!started||resetClock);claimDismissed=false;blackoutUntil=0;blackoutUsed=false;cpuSight=-1;$("blackoutMask").hidden=true;newTiles.clear();cpuClaimAt=0;$("playerHandArea").classList.remove("victory");$("cpuHandArea").classList.remove("victory");$("overlay").classList.remove("celebrate-player","celebrate-cpu");$("winAward").hidden=true;for(const r of refill)r.due=0;cpuPlan=null;cpuCursor=-1;cpuTapUntil=0;cpuPlanAt=0;$("cpuPointer").classList.remove("visible","tap");board=randomBoard();setDora([Math.floor(Math.random()*34)]);hands=[[],[]];selected=null;next=[now,now+cpuThinkDelay()];if(!started||resetClock)endAt=now+ROUND;else if(finishing&&pauseAt!==null)endAt+=Math.max(0,now-pauseAt);pauseAt=null;resetAt=0;finishing=false;matchEnded=false;active=true;started=true;$('overlay').hidden=true;render();status('中央の牌をクリックして取得')}
 function emptyCount(){return board.filter(t=>t===null).length}
 function fieldCounts(){return counts(board.filter(t=>t!==null))}
 function refreshRefill(now=performance.now()){
@@ -623,7 +701,48 @@ function checkRefills(now){for(const r of refill)if(r.due&&now>=r.due)r.due=0;fo
 $("refill1").onclick=armRefill;
 $("replaceBoard").onclick=()=>{const now=performance.now();if(!active||refill[0].due>now||!board.some(t=>t!==null))return;const pool=[];for(let t=0;t<34;t++)for(let k=0;k<4;k++)pool.push(t);newTiles.clear();for(let j=0;j<board.length;j++)if(board[j]!==null){const t=pool.splice(Math.floor(Math.random()*pool.length),1)[0];board[j]=t;newTiles.set(j,{tile:t,at:now})}cpuPlan=null;cpuCursor=-1;next[1]=now+cpuThinkDelay();refill[0].due=now+REFILL_COOLDOWN;sound('release',.78,.9);render();status("中央の牌を入れ替えました");refreshRefill(now)};
 function status(s){$('status').textContent=s}
-function showOverlay(title,desc,btn='次のラウンド'){ $('overlayTitle').textContent=title;$('overlayText').textContent=desc;$('start').textContent=btn;$('overlay').hidden=false}
+const ROUND_RESULT_MS=2400;
+const CPU_RANK_NAMES={easy:'雀豪',normal:'雀聖',hard:'魂天'};
+let cpuMatchSettings=null;
+function currentCpuMatchSetting(){return CPU_RANK_NAMES[cpuLevel]+'（速度×'+cpuSpeed.toFixed(2)+'）'}
+function recordCpuMatchSettings(reset=false){
+ const setting=currentCpuMatchSetting();
+ if(reset||!cpuMatchSettings)cpuMatchSettings={first:setting,last:setting,changes:0};
+ else if(cpuMatchSettings.last!==setting){cpuMatchSettings.last=setting;cpuMatchSettings.changes++}
+}
+function cpuMatchDescription(){
+ const info=cpuMatchSettings;
+ if(!info)return 'CPU：'+currentCpuMatchSetting();
+ if(!info.changes)return 'CPU：'+info.first;
+ return 'CPU設定途中変更あり（'+info.changes+'回）\n開始：'+info.first+'／最終：'+info.last;
+}
+function hideWinShare(){const el=$('shareWin');el.hidden=true;el.removeAttribute('href')}
+function showWinShare(online=false){
+ hideWinShare();
+ if(!matchEnded||scores[0]<=scores[1])return;
+ const opponent=online?'相手':'CPU';
+ const mode=online?'オンライン対戦':cpuMatchDescription();
+ const text='アガリDASH！で勝利！🀄\n'+mode+'\n自分 '+fmt(scores[0])+'点 ／ '+opponent+' '+fmt(scores[1])+'点\n\n#アガリDASH #麻雀';
+ const el=$('shareWin');
+ el.href='https://twitter.com/intent/tweet?text='+encodeURIComponent(text)+'&url='+encodeURIComponent('https://hokusai7.github.io/AgariDASH/');
+ el.hidden=false;
+}
+function clearNextCountdown(){
+ // A manual next-round click or leaving the result cancels the inline hold;
+ // fresh() already credits the whole result duration to the match clock.
+ if(resultPauseInline){resultPauseInline=false;manualPauseAt=null;manualPauseWasActive=false;resumeAudio()}
+ $('pauseRound').hidden=true;syncRoundPauseUi();
+ const el=$('start');el.classList.remove('next-countdown');el.style.removeProperty('--next-progress');el.disabled=false;
+}
+function updateNextCountdown(deadline,now,online=false){
+ const el=$('start'),remaining=Math.max(0,Math.min(ROUND_RESULT_MS,deadline-now));
+ const label=remaining>0?'次の盤面へ　'+(Math.ceil(remaining/100)/10).toFixed(1)+'秒':'次の盤面へ切り替え中…';
+ $('pauseRound').hidden=online||tutorialStep>=0||netMode||!finishing;
+ if(el.textContent!==label)el.textContent=label;
+ el.hidden=false;el.disabled=online;el.classList.add('next-countdown');
+ el.style.setProperty('--next-progress',String(remaining/ROUND_RESULT_MS));
+}
+function showOverlay(title,desc,btn='次のラウンド'){ clearNextCountdown();hideWinShare();$('overlayTitle').textContent=title;$('overlayText').textContent=desc;$('start').textContent=btn;$('overlay').hidden=false}
 function handleHand(i){
  if(tutorialStep>=0)return tutorialHand(i);
  if(netMode)return netHand(i);
@@ -644,7 +763,7 @@ function canHumanTake(i,now=performance.now()){
 function render(){syncAudioScene();$("pauseCpu").hidden=!canPauseCpu();$("backTitle").hidden=!started||netMode||tutorialStep>=0;$("tutorialReplay").hidden=started||netMode||tutorialStep>=0;$("titleOnline").hidden=started||netMode||tutorialStep>=0;for(let p=0;p<2;p++){const id=p===0?'my':'cpu',el=$(id+'Hand');el.replaceChildren();$(id+'Count').textContent=hands[p].length+' / 14';const sorted=hands[p].slice(0,13).map((t,i)=>({t,i})).sort((a,b)=>a.t-b.t);for(let j=0;j<14;j++){const slot=document.createElement('div');slot.className='slot'+(j===13?' draw-slot':'');const item=j===13?(hands[p].length===14?{t:hands[p][13],i:13}:null):sorted[j];if(item){let {t,i}=item;const button=tile(t,p===0?()=>handleHand(i):null,p===0&&selected===i);button.dataset.handIndex=String(i);if(j===13)button.title='ツモ牌：'+tileName(t);slot.append(button)}el.append(slot)}}
  const el=$('board');el.replaceChildren();for(let i=0;i<board.length;i++){const cell=document.createElement('div');cell.className='cell';if(board[i]!==null&&board[i]!==undefined){const button=tile(board[i],()=>humanMove(i));button.dataset.boardIndex=String(i);button.classList.toggle("can-pick",canHumanTake(i));button.setAttribute("aria-disabled",String(!canHumanTake(i)));cell.append(button);const entry=newTiles.get(i),age=entry?performance.now()-entry.at:Infinity;if(entry&&entry.tile===board[i]&&age<650){cell.classList.add("refill-new");cell.style.setProperty("--new-offset",(-age)+"ms");}}else{const empty=document.createElement('div');empty.className='empty';cell.append(empty)}el.append(cell)}
  $('boardCount').textContent='残り '+board.filter(t=>t!==null).length+' 枚';$('myScore').textContent=fmt(scores[0]);$('cpuScore').textContent=fmt(scores[1]);for(let side=0;side<2;side++){const id=side===0?'myStreak':'cpuStreak';$(id).textContent="次 ×"+(1+streaks[side]/10).toFixed(1);$(id).hidden=streaks[side]===0}$('roundLabel').textContent='ROUND '+String(round).padStart(2,'0');renderClaimPrompt();if(tutorialStep>=0)applyTutorialControls()}
-function move(p,bi,hi=null){const now=performance.now();if(!active||now<next[p]||board[bi]==null)return false;if(hi!==null){if(hi<0||hi>=hands[p].length)return false;if(hands[p][hi]!==board[bi]&&fieldCounts()[hands[p][hi]]>=4){if(p===0)status("中央に同じ牌が4枚あるため交換できません");return false}[hands[p][hi],board[bi]]=[board[bi],hands[p][hi]]}else{if(hands[p].length>=14)return false;hands[p].push(board[bi]);board[bi]=null}newTiles.delete(bi);next[p]=now+(p===1?cpuThinkDelay():COOLDOWN);if(p===0){selected=null;claimDismissed=false}sound('clack',p===0?.86:.40,p===0?1.05:.95);render();if(winning(hands[p])){if(p===1){cpuClaimAt=now+CPU_LEVELS[cpuLevel].claim;}else status("和了形完成！アガリを押してください")}return true}
+function move(p,bi,hi=null){const now=performance.now();if(!active||now<next[p]||board[bi]==null)return false;if(hi!==null){if(hi<0||hi>=hands[p].length)return false;if(hands[p][hi]!==board[bi]&&fieldCounts()[hands[p][hi]]>=4){if(p===0)status("中央に同じ牌が4枚あるため交換できません");return false}[hands[p][hi],board[bi]]=[board[bi],hands[p][hi]]}else{if(hands[p].length>=14)return false;hands[p].push(board[bi]);board[bi]=null}newTiles.delete(bi);next[p]=now+(p===1?cpuThinkDelay():COOLDOWN);if(p===0){selected=null;claimDismissed=false}sound('clack',p===0?.86:.40,p===0?1.05:.95);render();if(winning(hands[p])){if(p===1){cpuClaimAt=now+cpuClaimDelay();}else status("和了形完成！アガリを押してください")}return true}
 function renderClaimPrompt(){
  const visible=active&&!claimDismissed&&winning(hands[0]);
  $('claimPrompt').hidden=!visible;$('claimWin').hidden=!visible;
@@ -729,13 +848,13 @@ function cpuMove(now=performance.now()){
  }
  if(!cpuPlan||board[cpuPlan.bi]!==cpuPlan.tile){
   cpuPlan=null;
-  if(now<next[1]-500)return;
+  if(now<next[1]-cpuPlanLead())return;
   const pick=pickCpuMove();
   if(!pick){if(blackoutActive(now)){cpuSight=Math.floor(Math.random()*board.length);cpuCursor=cpuSight}next[1]=now+cpuThinkDelay();return}
   cpuPlan={bi:pick[0],hi:pick[1],tile:board[pick[0]]};
   cpuPlanAt=now;cpuCursor=pick[0];if(blackoutActive(now))cpuSight=pick[0];
  }
- if(now>=next[1]&&now-cpuPlanAt>=280){
+ if(now>=next[1]&&now-cpuPlanAt>=cpuPlanDuration()){
   const plan=cpuPlan;cpuPlan=null;cpuTapUntil=now+170;
   if(!move(1,plan.bi,plan.hi))next[1]=now+cpuThinkDelay();
  }
@@ -758,7 +877,7 @@ function finishMatch(){
  for(const r of refill)r.due=0;
  $("overlay").classList.remove("celebrate-player","celebrate-cpu");$("winAward").hidden=true;$("playerHandArea").classList.remove("victory");$("cpuHandArea").classList.remove("victory");
  const result=scores[0]===scores[1]?"引き分け":scores[0]>scores[1]?"あなたの勝利！":"CPUの勝利！";
- render();showOverlay(result,"対戦終了\nあなた "+fmt(scores[0])+"点　／　CPU "+fmt(scores[1])+"点","再戦");
+ render();showOverlay(result,"対戦終了\nあなた "+fmt(scores[0])+"点　／　CPU "+fmt(scores[1])+"点","再戦");showWinShare(false);
  if(scores[0]!==scores[1])$("overlay").classList.add(scores[0]>scores[1]?"celebrate-player":"celebrate-cpu");
  sound(scores[0]>scores[1]?'record':scores[0]<scores[1]?'over':'ui',.65);status("制限時間終了");
 }
@@ -770,7 +889,7 @@ function finish(p){
  const result=scoreHand(hands[p]);streaks[p]++;streaks[1-p]=0;const bonus=(9+streaks[p])/10,earned=Math.round((result?.points||0)*bonus);scores[p]+=earned;
  render();showOverlay(p===0?'あなたの和了！':'CPUの和了！',result.yaku.join("・")+"\n"+(result.rank||result.han+"翻 "+result.fu+"符")+"　"+fmt(result.points)+"点 × "+bonus.toFixed(1)+(streaks[p]>1?"（"+streaks[p]+"連続）":""),'次の盤面へ');
  $("winAward").textContent="+"+fmt(earned)+" 点";$("overlay").classList.add(p===0?"celebrate-player":"celebrate-cpu");$("winAward").hidden=false;$(p===0?"playerHandArea":"cpuHandArea").classList.add("victory");
- sound(p===0?'record':'over',.58);resetAt=performance.now()+2400;status('ラウンド終了');
+ sound(p===0?'record':'over',.58);resetAt=performance.now()+ROUND_RESULT_MS;updateNextCountdown(resetAt,performance.now());status('ラウンド終了');
 }
 let mousePresent=false;
 function locateMouse(e){if(e.pointerType==="pen"||e.pointerType==="touch"||e.pointerType==="mouse"){mousePresent=true;const el=$("mouseRing");el.style.left=e.clientX+"px";el.style.top=e.clientY+"px";$("blackoutMask").style.setProperty("--light-x",e.clientX+"px");$("blackoutMask").style.setProperty("--light-y",e.clientY+"px")}}
@@ -779,10 +898,57 @@ document.addEventListener("pointerdown",locateMouse,{passive:true});
 document.addEventListener("pointerout",e=>{if(!e.relatedTarget){mousePresent=false;$("mouseRing").classList.remove("cooling")}}, {passive:true});
 window.addEventListener("blur",()=>{mousePresent=false;$("mouseRing").classList.remove("cooling")});
 function drawCooldownRing(id,p,now,visible){const el=$(id),remaining=active&&COOLDOWN>0?Math.max(0,next[p]-now):0;el.style.setProperty("--remaining",(COOLDOWN>0?Math.min(1,remaining/COOLDOWN)*360:0)+"deg");el.classList.toggle("cooling",visible&&remaining>0)}
-function tick(){if(manualPauseAt!==null){requestAnimationFrame(tick);return}if(tutorialStep>=0)return tutorialTick();if(netMode)return netTick();const now=performance.now();if(started&&!matchEnded&&!finishing&&now>=endAt)finishMatch();else if(active){if(cpuClaimAt){if(now>=cpuClaimAt&&winning(hands[1]))finish(1);else if(!winning(hands[1]))cpuClaimAt=0}else if(now>=next[1]-500||cpuPlan)cpuMove(now)}if(finishing&&now>=resetAt){round++;fresh(now)}const clockNow=finishing&&pauseAt!==null?pauseAt:now;const rem=started?Math.max(0,Math.ceil((endAt-clockNow)/1000)):120;$('timer').textContent=Math.floor(rem/60)+':'+String(rem%60).padStart(2,'0');const timerEl=$("boardTime"),remainingFraction=!started?1:Math.max(0,Math.min(1,(endAt-clockNow)/ROUND));timerEl.style.setProperty("--time-progress",remainingFraction*360+"deg");timerEl.classList.toggle("urgent",rem<=20);$('board').classList.toggle('wait',active&&now<next[0]);$('board').classList.toggle('ready',active&&now>=next[0]);checkRefills(now);drawCpuCursor(now);drawCooldownRing("mouseRing",0,now,mousePresent);drawCooldownRing("cpuRing",1,now,cpuCursor>=0);requestAnimationFrame(tick)}
+function tick(){if(manualPauseAt!==null){requestAnimationFrame(tick);return}if(tutorialStep>=0)return tutorialTick();if(netMode)return netTick();const now=performance.now();if(started&&!matchEnded&&!finishing&&now>=endAt)finishMatch();else if(active){if(cpuClaimAt){if(now>=cpuClaimAt&&winning(hands[1]))finish(1);else if(!winning(hands[1]))cpuClaimAt=0}else if(now>=next[1]-cpuPlanLead()||cpuPlan)cpuMove(now)}if(finishing&&now>=resetAt){round++;fresh(now)}else if(finishing){updateNextCountdown(resetAt,performance.now())}const clockNow=finishing&&pauseAt!==null?pauseAt:now;const rem=started?Math.max(0,Math.ceil((endAt-clockNow)/1000)):120;$('timer').textContent=Math.floor(rem/60)+':'+String(rem%60).padStart(2,'0');const timerEl=$("boardTime"),remainingFraction=!started?1:Math.max(0,Math.min(1,(endAt-clockNow)/ROUND));timerEl.style.setProperty("--time-progress",remainingFraction*360+"deg");timerEl.classList.toggle("urgent",rem<=20);$('board').classList.toggle('wait',active&&now<next[0]);$('board').classList.toggle('ready',active&&now>=next[0]);checkRefills(now);drawCpuCursor(now);drawCooldownRing("mouseRing",0,now,mousePresent);drawCooldownRing("cpuRing",1,now,cpuCursor>=0);requestAnimationFrame(tick)}
 
 $("claimWin").onclick=()=>{if(active&&winning(hands[0]))finish(0)};
-$("cpuLevel").onchange=()=>{cpuLevel=$("cpuLevel").value;if(active){cpuPlan=null;cpuCursor=-1;next[1]=performance.now()+cpuThinkDelay();const old=$("board").querySelector(".cpu-target");if(old)old.classList.remove("cpu-target","cpu-tap")}};
+function renderCpuConfig(){
+ const lv=CPU_LEVELS[cpuLevel],factor=cpuSpeed.toFixed(2);
+ $('cpuRankLabel').textContent='CPU '+CPU_RANK_NAMES[cpuLevel];
+ $('cpuSpeedLabel').textContent='×'+factor;
+ $('cpuConfigBtn').setAttribute('aria-label',$('cpuRankLabel').textContent+'、速度'+factor+'倍。CPU設定を開く');
+ $('cpuLevel').value=cpuLevel;$('cpuSpeed').value=cpuSpeed;$('cpuSpeedValue').textContent='×'+factor;
+ $('cpuSpeedEstimate').textContent='1操作の目安 '+(lv.min/cpuSpeed/1000).toFixed(2)+'〜'+(lv.max/cpuSpeed/1000).toFixed(2)+'秒';
+ $('cpuSpeedMinus').disabled=cpuSpeed<=.5;$('cpuSpeedPlus').disabled=cpuSpeed>=2;
+}
+function cpuConfigClock(){return manualPauseAt??performance.now()}
+function cpuConfigInPlay(){return !netMode&&tutorialStep<0&&(active||manualPauseWasActive)&&!finishing&&!matchEnded}
+function setCpuSpeed(value){
+ const old=cpuSpeed,factor=normalizeCpuSpeed(value);
+ if(old!==factor&&cpuConfigInPlay()){
+  const now=cpuConfigClock(),ratio=old/factor;
+  next[1]=now+Math.max(0,next[1]-now)*ratio;
+  if(cpuClaimAt>0)cpuClaimAt=now+Math.max(0,cpuClaimAt-now)*ratio;
+  if(cpuPlan)cpuPlanAt=now-Math.max(0,now-cpuPlanAt)*ratio;
+ }
+ cpuSpeed=factor;try{localStorage.setItem('adCpuSpeed55',String(factor))}catch{}
+ renderCpuConfig();
+}
+$('cpuLevel').onchange=()=>{
+ const value=$('cpuLevel').value;if(!Object.hasOwn(CPU_LEVELS,value))return;
+ cpuLevel=value;
+ if(cpuConfigInPlay()){
+  const now=cpuConfigClock();cpuPlan=null;cpuCursor=-1;cpuTapUntil=0;next[1]=now+cpuThinkDelay();
+  if(cpuClaimAt>0)cpuClaimAt=now+cpuClaimDelay();
+  const old=$('board').querySelector('.cpu-target');if(old)old.classList.remove('cpu-target','cpu-tap');
+ }
+ renderCpuConfig();
+};
+$('cpuSpeed').oninput=()=>setCpuSpeed($('cpuSpeed').value);
+$('cpuSpeedMinus').onclick=()=>setCpuSpeed(cpuSpeed-.05);
+$('cpuSpeedPlus').onclick=()=>setCpuSpeed(cpuSpeed+.05);
+$('cpuSpeedReset').onclick=()=>setCpuSpeed(1);
+$('cpuConfigBtn').onclick=()=>{
+ if(netMode||tutorialStep>=0||manualPauseAt!==null)return;
+ renderCpuConfig();
+ if(canPauseCpu())pauseCpu(true);else $('cpuConfig').showModal();
+};
+function closeCpuConfig(){
+ if(manualPauseAt!==null)resumeCpu();
+ else{$('cpuConfig').close();$('cpuConfigBtn').focus({preventScroll:true})}
+}
+$('cpuConfigDone').onclick=closeCpuConfig;
+$('cpuConfig').addEventListener('cancel',e=>{e.preventDefault();closeCpuConfig()});
+renderCpuConfig();
 $('start').onclick=()=>{if(matchEnded){restartMatch();return}if(started&&!finishing&&performance.now()>=endAt){finishMatch();return}if(started)round++;fresh()};$('reroll').onclick=()=>{if(!started||!active)return;if(performance.now()>=endAt){finishMatch();return}round++;fresh()};$('resetMatch').onclick=restartMatch;const helpDialog=$('help');
 function initRules(){
  for(const row of helpDialog.querySelectorAll('.rule-tiles')){
@@ -863,7 +1029,7 @@ function netApplyAction(s,a,seat,now){
   } else if(a.type==='claim'){
    if(!winning(hand)||s[h]!==a.hand)return;
    const result=scoreHand(hand,decode(s.dora));if(!result)return;
-   s.rev++;s[k]++;s['k'+other]=0;s.award=Math.round(result.points*(9+s[k])/10);s[sk]+=s.award;s.winner=seat;s.paused=Math.max(0,s.deadline-now);s.pauseUntil=now+2400;s.phase='result';
+   s.rev++;s[k]++;s['k'+other]=0;s.award=Math.round(result.points*(9+s[k])/10);s[sk]+=s.award;s.winner=seat;s.paused=Math.max(0,s.deadline-now);s.pauseUntil=now+ROUND_RESULT_MS;s.phase='result';
   } else return;
  }
  s.action=a.type;s.actor=a.uid;return s;
@@ -872,8 +1038,8 @@ function netError(e){console.warn(e);const key=String(e?.code||e?.message||'');i
 function netLobbyRefresh(){const waiting=!!netCode;$('netChoice').hidden=waiting;$('netWaiting').hidden=!waiting;$('netCreate').disabled=netLobbyBusy||waiting;$('netJoin').disabled=netLobbyBusy||waiting;$('netCodeInput').disabled=netLobbyBusy||waiting;$('netCodeDisplay').textContent=netCode||'----';$('netCopy').disabled=!waiting;$('netClose').textContent=waiting?'ルームから退出':'タイトルへ'}
 function netMessage(s){$('netMessage').textContent=s;netLobbyRefresh()}
 function netSetLobby(open){$('netLobby').hidden=!open}
-function netLabels(on){document.querySelector('.side-score-label').firstChild.nodeValue=on?'相手 ':'CPU ';$('cpuPointer').querySelector('.name').textContent=on?'相手':'CPU';$('cpuLevel').hidden=on;$('resetMatch').textContent=on?'退出':'最初から';$('onlineBtn').textContent=on?'オンライン':'対人戦'}
-function netClearEffects(){$('overlay').classList.remove('celebrate-player','celebrate-cpu');$('winAward').hidden=true;$('playerHandArea').classList.remove('victory');$('cpuHandArea').classList.remove('victory');$('start').hidden=false;}
+function netLabels(on){document.querySelector('.side-score-label').firstChild.nodeValue=on?'相手 ':'CPU ';$('cpuPointer').querySelector('.name').textContent=on?'相手':'CPU';$('cpuConfigBtn').hidden=on;$('resetMatch').textContent=on?'退出':'最初から';$('onlineBtn').textContent=on?'オンライン':'対人戦'}
+function netClearEffects(){clearNextCountdown();hideWinShare();$('overlay').classList.remove('celebrate-player','celebrate-cpu');$('winAward').hidden=true;$('playerHandArea').classList.remove('victory');$('cpuHandArea').classList.remove('victory');$('start').hidden=false;}
 function netLeave(){
  if(netSDK&&netCode&&netState?.phase==='waiting'&&netSeat===0){const ref=nr(),token=netState.token,uid=netSDK.uid;netSDK.runTransaction(ref,s=>s?.token===token&&s.p0===uid&&s.phase==='waiting'?null:undefined,{applyLocally:false}).catch(()=>{})}
  netEpoch++;netUnsub?.();netCursorUnsub?.();netUnsub=netCursorUnsub=null;
@@ -921,8 +1087,8 @@ function netSync(s){
   netSetLobby(false);
   if(s.phase==='play'){netClearEffects();$('overlay').hidden=true;status(winning(hands[0])?(claimDismissed?'手牌を交換するとアガリを再表示します。':'和了形完成！アガリを押してください'):'オンライン対戦中');}
   else if(s.phase==='result'){netClearEffects();const p=s.winner===netSeat?0:1,result=scoreHand(hands[p],doraTiles),bonus=(9+streaks[p])/10;
-   showOverlay(p===0?'あなたの和了！':'相手の和了！',result?result.yaku.join('・')+'\n'+(result.rank||result.han+'翻 '+result.fu+'符')+'　'+fmt(result.points)+'点 × '+bonus.toFixed(1):'和了！','次の盤面へ');$('start').hidden=true;$('winAward').textContent='+'+fmt(s.award)+' 点';$('winAward').hidden=false;$('overlay').classList.add(p===0?'celebrate-player':'celebrate-cpu');$(p===0?'playerHandArea':'cpuHandArea').classList.add('victory');
-  }else if(s.phase==='ended'){netClearEffects();showOverlay(scores[0]===scores[1]?'引き分け':scores[0]>scores[1]?'あなたの勝利！':'相手の勝利！','対戦終了\nあなた '+fmt(scores[0])+'点 ／ 相手 '+fmt(scores[1])+'点','再戦');if(scores[0]!==scores[1])$('overlay').classList.add(scores[0]>scores[1]?'celebrate-player':'celebrate-cpu')}
+   showOverlay(p===0?'あなたの和了！':'相手の和了！',result?result.yaku.join('・')+'\n'+(result.rank||result.han+'翻 '+result.fu+'符')+'　'+fmt(result.points)+'点 × '+bonus.toFixed(1):'和了！','次の盤面へ');updateNextCountdown(s.pauseUntil,n,true);$('winAward').textContent='+'+fmt(s.award)+' 点';$('winAward').hidden=false;$('overlay').classList.add(p===0?'celebrate-player':'celebrate-cpu');$(p===0?'playerHandArea':'cpuHandArea').classList.add('victory');
+  }else if(s.phase==='ended'){netClearEffects();showOverlay(scores[0]===scores[1]?'引き分け':scores[0]>scores[1]?'あなたの勝利！':'相手の勝利！','対戦終了\nあなた '+fmt(scores[0])+'点 ／ 相手 '+fmt(scores[1])+'点','再戦');showWinShare(true);if(scores[0]!==scores[1])$('overlay').classList.add(scores[0]>scores[1]?'celebrate-player':'celebrate-cpu')}
   if(!netCursorRef){const sdk=netSDK;netCursorRef=nc(sdk.uid);netCursorUnsub=sdk.onValue(nc(s['p'+(1-netSeat)]),snap=>{netCursor=snap.val()},()=>{});sdk.onDisconnect(netCursorRef).remove().catch(()=>{})}
  }
  render();refreshRefill(now);
@@ -947,6 +1113,7 @@ function netTick(){
  const now=performance.now(),n=netNow(),s=netState;
  let remain=ROUND;
  if(s){remain=s.phase==='result'?s.paused:s.phase==='ended'?0:s.phase==='waiting'?ROUND:Math.max(0,s.deadline-n);
+   if(s.phase==='result')updateNextCountdown(s.pauseUntil,n,true);
   if(netConnected&&!netBusy&&now-netAdvance>500&&((s.phase==='play'&&n>=s.deadline)||(s.phase==='result'&&n>=s.pauseUntil))){netAdvance=now;netAction('advance')}
  }
  const rem=Math.ceil(remain/1000);$('timer').textContent=Math.floor(rem/60)+':'+String(rem%60).padStart(2,'0');$('boardTime').style.setProperty('--time-progress',Math.min(1,remain/ROUND)*360+'deg');$('boardTime').classList.toggle('urgent',rem<=20);$('board').classList.toggle('ready',active);checkRefills(now);netDrawCursor();requestAnimationFrame(tick);
@@ -976,7 +1143,7 @@ const guideSteps=[
  ['光っている牌を取ってアガリ形を完成','13枚の手牌に、あと1枚必要です。','[data-board-index="19"]'],
  ['アガリ！ボタンを押す','14枚のアガリ形が完成したら得点を獲得します。','#claimWin']
 ];
-const trainingControls=['cpuLevel','onlineBtn','helpBtn','resetMatch','backTitle'];
+const trainingControls=['cpuConfigBtn','cpuLevel','onlineBtn','helpBtn','resetMatch','backTitle'];
 function tutorialStored(){try{return localStorage.getItem(TUTORIAL_KEY)==='1'}catch{return false}}
 function rememberTutorial(){try{localStorage.setItem(TUTORIAL_KEY,'1')}catch{}}
 function trainingBoard(fixed){
